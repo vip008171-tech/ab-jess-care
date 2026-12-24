@@ -2254,7 +2254,7 @@
           const m = headers.find(h => kws.some(k => normAr(h).includes(normAr(k))));
           if (m) sel.value = m;
         };
-        fill('mSerial', ['serial', 'سيريال', 'رقم الفاتور', 'order', 'كود', 'id', 'فاتور']);
+        fill('mSerial', ['الفاتوره', 'رقم الفاتور', 'فاتور', 'invoice', 'order', 'سيريال', 'serial', 'كود', 'id']);
         fill('mName', ['name', 'اسم', 'عميل']);
         fill('mPhone', ['phone', 'هاتف', 'موبايل', 'تليفون', 'واتس', 'رقم']);
         fill('mGov', ['محافظ', 'gov', 'governorate', 'city', 'مدين']);
@@ -2297,7 +2297,7 @@
         const salesName = kSales ? String(r[kSales] || '').trim() : '';
         const sourceName = kSource ? String(r[kSource] || '').trim() : '';
         return {
-          id: `${d}-${serial}-${i}`, date: d, serial,
+          id: `${d}-${serial}`, date: d, serial,
           name: kNam ? String(r[kNam] || `عميل ${i + 1}`) : `عميل ${i + 1}`,
           phone: kPhn ? String(r[kPhn] || '') : '', gov, area: area || '—',
           products: kPrd ? String(r[kPrd] || '') : '', price: kPrc ? r[kPrc] : 0,
